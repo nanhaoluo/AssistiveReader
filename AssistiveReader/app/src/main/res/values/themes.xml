@@ -1,0 +1,21 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.AssistiveReader" parent="Theme.MaterialComponents.DayNight.DarkActionBar">
+        <item name="colorPrimary">@color/reader_primary</item>
+        <item name="colorPrimaryVariant">@color/reader_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/reader_accent</item>
+        <item name="colorSecondaryVariant">@color/reader_accent</item>
+        <item name="colorOnSecondary">@color/reader_text_primary</item>
+        <item name="android:statusBarColor" tools:targetApi="l">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/reader_background</item>
+    </style>
+
+    <style name="Theme.AssistiveReader.NoActionBar" parent="Theme.AssistiveReader">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+    <style name="Theme.AssistiveReader.AppBarOverlay" parent="ThemeOverlay.AppCompat.Dark.ActionBar" />
+
+    <style name="Theme.AssistiveReader.PopupOverlay" parent="ThemeOverlay.AppCompat.Light" />
+</resources>

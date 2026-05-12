@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="background_color">#F5F5F5</color>
+    <color name="error_color">#FF0000</color>
+
+    <color name="primary_green">#7AAA35</color>
+    <color name="tab_selected">#7AAA35</color>
+    <color name="tab_unselected">#7A7E83</color>
+    <color name="background_gray">#F8F8F8</color>
+
+    <!-- AssistiveReader theme colors -->
+    <color name="reader_primary">#1F6F68</color>
+    <color name="reader_accent">#F5C542</color>
+    <color name="reader_background">#F3F6F5</color>
+    <color name="reader_panel">#F9FBFA</color>
+    <color name="reader_panel_border">#D9E4E1</color>
+    <color name="reader_text_primary">#172321</color>
+    <color name="reader_text_secondary">#5B6B67</color>
+    <color name="reader_header_secondary">#D9F2EE</color>
+</resources>
